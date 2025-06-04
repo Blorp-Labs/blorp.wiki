@@ -68,3 +68,6 @@ const postSchema = z.object({
 // These internal representations of e.g. posts are defined via zod so we can validate the actual data if we want to.
 
 // The example I've given is for post, but I plan on doing the same for person, community, comment, and maybe more
+```
+
+It's still a work in progress, but you can view the [api adapter on this branch](https://github.com/christianjuth/blorp/blob/c7fc7df6b50305b615bf104b65920aa36b47279d/src/lib/lemmy/adapters/client.ts#L14).
